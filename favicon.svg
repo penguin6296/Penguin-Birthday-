@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="100%" height="100%" fill="none">
+  <defs>
+    <linearGradient id="aFavGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="64" height="64" rx="14" fill="#07090E"/>
+
+  <!-- High-contrast 'A' Emblem for Favicon -->
+  <g transform="translate(10, 10) scale(0.086)">
+    <path d="M 256 92 C 248 92, 240 98, 235 106 L 118 392 C 112 406, 122 420, 137 420 L 182 420 C 192 420, 200 414, 204 404 L 225 348 L 256 266 L 256 92 Z" fill="#22D3EE"/>
+    <path d="M 256 92 L 256 266 L 287 348 L 308 404 C 312 414, 320 420, 330 420 L 375 420 C 390 420, 400 406, 394 392 L 277 106 C 272 98, 264 92, 256 92 Z" fill="#818CF8"/>
+    <path d="M 166 312 C 156 312, 149 302, 154 292 C 158 284, 166 278, 176 278 L 336 278 C 346 278, 354 284, 358 292 C 363 302, 356 312, 346 312 L 166 312 Z" fill="url(#aFavGrad)"/>
+    <path d="M 256 160 L 294 256 L 218 256 Z" fill="#07090E"/>
+    <circle cx="256" cy="100" r="16" fill="#FFFFFF"/>
+    <circle cx="256" cy="100" r="10" fill="#06B6D4"/>
+  </g>
+</svg>
